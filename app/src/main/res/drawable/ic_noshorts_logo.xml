@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Play Button (YouTube style) -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M166.7,50c-1.9,-7.2 -7.6,-12.9 -14.8,-14.8C138.8,32.5 100,32.5 100,32.5s-38.8,0 -51.9,2.7c-7.2,1.9 -12.9,7.6 -14.8,14.8C30.6,63.1 30.6,100 30.6,100s0,36.9 2.7,50c1.9,7.2 7.6,12.9 14.8,14.8c13.1,2.7 51.9,2.7 51.9,2.7s38.8,0 51.9,-2.7c7.2,-1.9 12.9,-7.6 14.8,-14.8c2.7,-13.1 2.7,-50 2.7,-50s0,-36.9 -2.7,-50z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M86.1,128.7V71.3L125.6,100z"/>
+    <!-- No/Block Slash -->
+    <path
+        android:fillColor="#000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="8"
+        android:pathData="M160,40 L40,160"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="12"
+        android:pathData="M100,100 m-80,0 a80,80 0,1 1,160 0 a80,80 0,1 1,-160 0"/>
+    <path
+        android:strokeColor="#FF0000"
+        android:strokeWidth="12"
+        android:pathData="M160,40 L40,160"/>
+</vector>

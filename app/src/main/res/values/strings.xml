@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">No shoorts</string>
+    <string name="app_name">NoShorts</string>
+    <string name="accessibility_description">O NoShorts usa este serviço para detectar e bloquear automaticamente vídeos do YouTube Shorts, ajudando você a economizar tempo.</string>
 </resources>
